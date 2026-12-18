@@ -31,7 +31,7 @@ CUSTOM_CLASSES =  {
                     }
 
 
-image_path = r"C:\Users\siwel\OneDrive\Documents\MEGA\code\odd\roboflow\inference_sdk\fredick.jpg"
+image_path = r"IMAGE TO RUN LOCAL INFERENCE"
 frame_bgr = cv.imread(image_path)
 frame_rgb = cv.cvtColor(frame_bgr, cv.COLOR_BGR2RGB)
 
